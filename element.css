@@ -1,0 +1,142 @@
+/* ELEMENT HOVER EFFECTS */
+.element-icon {
+  transition: transform 0.3s ease, filter 0.3s ease;
+  cursor: pointer;
+}
+
+/* Pyro - Fire Flicker */
+.pyro:hover {
+  animation: fireFlicker 1s infinite alternate;
+}
+
+@keyframes fireFlicker {
+  0% {
+    filter: drop-shadow(0 0 5px #ff4500)
+            drop-shadow(0 0 10px #ff0000)
+            drop-shadow(0 0 20px #ff7300);
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 15px #ff0000)
+            drop-shadow(0 0 25px #ff8c00)
+            drop-shadow(0 0 35px #ff4500);
+    transform: scale(1.05);
+  }
+  100% {
+    filter: drop-shadow(0 0 8px #ff6347)
+            drop-shadow(0 0 18px #ff0000)
+            drop-shadow(0 0 28px #ff8c00);
+    transform: scale(1);
+  }
+}
+
+/* Hydro - Water Ripple */
+.hydro:hover {
+  animation: waterRipple 1.5s infinite ease-in-out;
+}
+
+@keyframes waterRipple {
+  0%, 100% {
+    filter: drop-shadow(0 0 5px #00bfff)
+            drop-shadow(0 0 10px #1e90ff);
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 15px #00ffff)
+            drop-shadow(0 0 25px #87cefa);
+    transform: scale(1.08);
+  }
+}
+
+/* Electro - Lightning Spark */
+.electro:hover {
+  animation: electroSpark 0.8s infinite alternate;
+}
+
+@keyframes electroSpark {
+  0%, 100% {
+    filter: drop-shadow(0 0 5px #d245f5)
+            drop-shadow(0 0 10px #d245f5);
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 20px #d245f5)
+            drop-shadow(0 0 30px #d245f5);
+    transform: scale(1.05) rotate(3deg);
+  }
+}
+
+/* Cryo - Ice Freeze */
+.cryo:hover {
+  animation: iceFreeze 2s infinite ease-in-out;
+}
+
+@keyframes iceFreeze {
+  0%, 100% {
+    filter: drop-shadow(0 0 5px #00eaff)
+            drop-shadow(0 0 10px #00bfff);
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 15px #87cefa)
+            drop-shadow(0 0 30px #00ffff);
+    transform: scale(1.08);
+  }
+}
+
+/* Anemo - Wind Swirl */
+.anemo:hover {
+  animation: windSwirl 1.5s infinite linear;
+}
+
+@keyframes windSwirl {
+  0% { transform: rotate(0deg) scale(1); filter: drop-shadow(0 0 5px #b0e0e6); }
+  50% { transform: rotate(15deg) scale(1.05); filter: drop-shadow(0 0 15px #add8e6); }
+  100% { transform: rotate(0deg) scale(1); filter: drop-shadow(0 0 5px #b0e0e6); }
+}
+
+/* Geo - Earth Glow */
+.geo:hover {
+  animation: geoGlow 1.5s infinite alternate;
+}
+
+@keyframes geoGlow {
+  0% {
+    filter: drop-shadow(0 0 5px #deb887)
+            drop-shadow(0 0 10px #d2b48c);
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 20px #f4a460)
+            drop-shadow(0 0 30px #cd853f);
+    transform: scale(1.05);
+  }
+  100% {
+    filter: drop-shadow(0 0 5px #deb887)
+            drop-shadow(0 0 10px #d2b48c);
+    transform: scale(1);
+  }
+}
+
+/* Dendro - Nature Glow */
+.dendro:hover {
+  animation: natureGlow 1.5s infinite alternate;
+}
+
+@keyframes natureGlow {
+  0% {
+    filter: drop-shadow(0 0 5px #32cd32)
+            drop-shadow(0 0 10px #228b22);
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 15px #7cfc00)
+            drop-shadow(0 0 25px #32cd32);
+    transform: scale(1.05);
+  }
+  100% {
+    filter: drop-shadow(0 0 5px #32cd32)
+            drop-shadow(0 0 10px #228b22);
+    transform: scale(1);
+  }
+}
